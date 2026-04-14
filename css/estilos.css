@@ -1,0 +1,111 @@
+/*Para establecer estilos en una etiqueta/clase/id <- selectores
+        selector{
+             "propiedaes" "valor" 
+             }
+             */
+body {
+    /*Textos y fuentes*/
+    font-family: Arial, Helvetica, sans-serif;
+    /*color: red;
+            font-size: 16px;
+            text-align: center;
+            font-weight: 800;
+            font-style: italic;*/
+}
+
+/*Estilo para clase */
+.inicio {
+    text-align: center;
+    font-style: italic;
+}
+
+header {
+    /*Cambio de color fondo*/
+    background-color: black;
+    /*background: fondo | background-color: cambia el color de fondo*/
+    color: white;
+    /*color: cambia el color del texto*/
+    padding: 20px;
+    /*Espacio interno de una etiqueta | 
+            padding: global
+            padding: (top-bottom)(left-right)
+            padding: top (left - rigth) bottom;
+            padding: top right bottom left*/
+    /*ubicaciones del padding
+            padding-top
+            padding-bottom
+            padding-left
+            padding.right
+            */
+    border-radius: 40px;
+    border-style: inset;
+    border: 5px solid gray;
+    /* border: trabaja con el marco del contenedor/etiqueta
+            border: grosor tipo color; 
+            tipos de borders: 
+            solid - linea continua
+            dashed- linea discontinua
+            dotted- puntos
+            double- 2 lineas
+            inset - sombra top
+            outset - sombra bottom
+            none - sin estilos 
+            */
+
+    border-radius: 40px;
+    /*border-radius: Trabaja con el marco doblando las esquinas*/
+
+    margin: 20px;
+    /*margin: espacio existente fuera de la etiqueta*/
+    /*
+            margin: global
+            margin: (top-bottom)(left-right)
+            margin: top (left - rigth) bottom;
+            margin: top right bottom left
+            
+            ubicaciones del margin
+            margin-top
+            margin-bottom
+            margin-left
+            margin.right
+
+            */
+    text-align: center;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+    margin: 20px;
+}
+
+/*Estilo para id*/
+#Habilidades {
+    text-align: center;
+ 
+}
+.main-contenido
+{
+        margin: 30px;
+        text-align: center;
+        background-color: gray;
+        padding: 20px;
+}
+
+.contenedor-cards{
+        display: flex;
+        flex-wrap: wrap;/*permitir que los elementos bajen a otra fila*/
+        gap: 20px;
+        justify-content: center;
+        
+
+}
+
+.footer{
+        margin-top:30px;
+        text-align: center;
+        background-color: black;
+        color: #fff;
+        pading: 20px;
+}
